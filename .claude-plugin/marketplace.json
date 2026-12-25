@@ -1,0 +1,14 @@
+{
+  "name": "mohsen-allani",
+  "owner": {
+    "name": "Mohsen Allani"
+  },
+  "description": "Small companions for the Claude desktop app, starting with Flop the Panda.",
+  "plugins": [
+    {
+      "name": "flop-panda",
+      "source": "./",
+      "description": "A small panda who lives in the corner of the Claude desktop app. He reads while Claude works, waves when Claude needs you, and you can pick him up and throw him."
+    }
+  ]
+}

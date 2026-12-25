@@ -1,0 +1,6 @@
+# Written by the app on each PC
+.claude-plugin/types/
+
+# System files
+.DS_Store
+Thumbs.db

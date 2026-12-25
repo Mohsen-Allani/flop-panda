@@ -1,0 +1,21 @@
+{
+  "name": "flop-panda",
+  "displayName": "Flop the Panda",
+  "version": "1.0.0",
+  "description": "A small panda who lives in the corner of the Claude desktop app. He reads while Claude works, waves when Claude needs you, and you can pick him up and throw him.",
+  "author": {
+    "name": "Mohsen Allani",
+    "url": "https://github.com/Mohsen-Allani"
+  },
+  "homepage": "https://github.com/Mohsen-Allani/flop-panda",
+  "repository": "https://github.com/Mohsen-Allani/flop-panda",
+  "license": "MIT",
+  "keywords": [
+    "panda",
+    "companion",
+    "pet",
+    "desktop",
+    "theme",
+    "dark"
+  ]
+}
