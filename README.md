@@ -2,7 +2,7 @@
 
 Claude is thinking. Throw a panda.
 
-![Flop is picked up, thrown across the window, lands on his head, then comes down under a rainbow parachute](docs/flop.gif)
+![The demo: Flop is thrown across the window, reads, waves, gets angry, jumps, eats bamboo, gets petted, gives a high five, sulks, comes down under a parachute and falls asleep](docs/flop.webp)
 
 Flop is a small panda who lives in the bottom right corner of the Claude desktop app, next to his bamboo. He keeps you company while Claude works, and he lets you know when it's your turn. He's free, and he goes away when you ask him to.
 
