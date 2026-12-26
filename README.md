@@ -11,17 +11,20 @@ Flop is a small panda who lives in the bottom right corner of the Claude desktop
 - Claude is busy: he sits down with a book, eats some bamboo or climbs it.
 - Claude has a question for you: he waves until you answer.
 - Claude is done: he jumps, and hearts come out.
-- Something went wrong: he's sad about it too.
-- Nobody has touched anything for a while: he falls asleep.
+- Something went wrong: he's angry about it too.
+- Nobody has touched anything for a while: he lies down and falls asleep.
 
 ## What you can do to him
 
 - **Throw him.** Hold him with the mouse, swing and let go. He bounces off the walls. A bad landing leaves a bump and some stars.
 - **Throw him high.** He often has a parachute with him.
-- **Poke him three times.** He turns his back on you.
-- **Stroke his head.** He forgives you.
+- **Let go of him next to the bamboo.** He grabs it, holds on for a moment and slides down.
+- **Hold the mouse still beside him.** After about three seconds he usually runs over and gives you a high five.
+- **Pet him.** He closes his eyes and hearts come out. He watches your mouse the rest of the time.
+- **Shake his bamboo.** Click it and the leaves fall. Wave the mouse at one and you may blow it onto his head.
+- **Poke him.** Twice makes him angry, and the third time he turns his back on you. Pet him and he forgives you.
 
-![Flop reading, sulking with his back turned, under his parachute, and asleep](docs/moods.png)
+![Flop reading, being petted, giving a high five, jumping for joy, angry, sulking with his back turned, wearing a leaf, and under his parachute](docs/moods.png)
 
 ## Bring him home
 
